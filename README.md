@@ -1,5 +1,10 @@
 ## Hi there 👋
 
+My name is Saim, and I'm a Computer Science student at UMBC interested in all things Python and Software Engineering!
+
+- 🔭 I’m currently working on WhoGotNext, a pickup sports app that helps players connect, find games, and build comunities.
+- 💻 I have experience with **C++**, **Python**, **JavaScript/React**, and I’m always exploring new tools and technologies.
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/saimsiddique1/) | [Email](saimsiddique728@gmail.com)  
 <!--
 **SaimSiddique1/saimsiddique1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
